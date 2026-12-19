@@ -9,7 +9,6 @@ chrome.action.onClicked.addListener(async (tab) => {
   url.searchParams.set("streamId", streamId);
 
   await chrome.windows.create({
-      resizable: false,
     url: url.toString(),
     type: "popup",
     width: 720,
